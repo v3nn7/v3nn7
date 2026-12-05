@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg"
     width="700" height="258" viewBox="0 0 700 258"
     role="img" aria-labelledby="title">
-  <title id="title">GitHub stats: 24 stars, 2 forks, 18 repositories, 3 followers</title>
+  <title id="title">GitHub stats: 24 stars, 3 forks, 18 repositories, 3 followers</title>
   <style>
     .value { font: 700 30px 'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif; }
     .label { font: 600 11px SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace; letter-spacing: 1.5px; fill: #8b949e; }
@@ -30,7 +30,7 @@
           fill="#161b22" stroke="#30363d"/>
     <rect x="16" y="0" width="32" height="3" rx="1.5" fill="#6865ff"/>
     <text x="78.0" y="50" text-anchor="middle"
-          class="value" fill="#6865ff">2</text>
+          class="value" fill="#6865ff">3</text>
     <text x="78.0" y="76" text-anchor="middle"
           class="label">TOTAL FORKS</text>
   </g>
@@ -62,22 +62,22 @@
   </clipPath>
   <g clip-path="url(#bar)" class="fade" style="animation-delay:0.45s">
     <rect x="20" y="158" width="660" height="10" fill="#21262d"/>
-    <rect x="20.00" y="158" width="313.96" height="10" fill="#dea584"/><rect x="333.96" y="158" width="151.88" height="10" fill="#a8b9cc"/><rect x="485.85" y="158" width="137.57" height="10" fill="#f34b7d"/><rect x="623.41" y="158" width="20.08" height="10" fill="#3572a5"/><rect x="643.49" y="158" width="11.92" height="10" fill="#00c9ff"/><rect x="655.41" y="158" width="6.45" height="10" fill="#a78bfa"/><rect x="661.85" y="158" width="18.15" height="10" fill="#484f58"/>
+    <rect x="20.00" y="158" width="304.12" height="10" fill="#dea584"/><rect x="324.12" y="158" width="151.27" height="10" fill="#f34b7d"/><rect x="475.39" y="158" width="147.12" height="10" fill="#a8b9cc"/><rect x="622.51" y="158" width="19.48" height="10" fill="#3572a5"/><rect x="641.99" y="158" width="11.54" height="10" fill="#00c9ff"/><rect x="653.53" y="158" width="6.97" height="10" fill="#a78bfa"/><rect x="660.49" y="158" width="19.51" height="10" fill="#484f58"/>
   </g>
     <g class="fade" style="animation-delay:0.50s">
       <circle cx="25.0" cy="188" r="5" fill="#dea584"/>
       <text x="38.0" y="192" class="name">Rust
-        <tspan class="pct">47.6%</tspan></text>
+        <tspan class="pct">46.1%</tspan></text>
     </g>
     <g class="fade" style="animation-delay:0.56s">
-      <circle cx="245.0" cy="188" r="5" fill="#a8b9cc"/>
-      <text x="258.0" y="192" class="name">C
-        <tspan class="pct">23.0%</tspan></text>
+      <circle cx="245.0" cy="188" r="5" fill="#f34b7d"/>
+      <text x="258.0" y="192" class="name">C++
+        <tspan class="pct">22.9%</tspan></text>
     </g>
     <g class="fade" style="animation-delay:0.62s">
-      <circle cx="465.0" cy="188" r="5" fill="#f34b7d"/>
-      <text x="478.0" y="192" class="name">C++
-        <tspan class="pct">20.8%</tspan></text>
+      <circle cx="465.0" cy="188" r="5" fill="#a8b9cc"/>
+      <text x="478.0" y="192" class="name">C
+        <tspan class="pct">22.3%</tspan></text>
     </g>
     <g class="fade" style="animation-delay:0.68s">
       <circle cx="25.0" cy="210" r="5" fill="#3572a5"/>
@@ -87,16 +87,16 @@
     <g class="fade" style="animation-delay:0.74s">
       <circle cx="245.0" cy="210" r="5" fill="#00c9ff"/>
       <text x="258.0" y="214" class="name">Slint
-        <tspan class="pct">1.8%</tspan></text>
+        <tspan class="pct">1.7%</tspan></text>
     </g>
     <g class="fade" style="animation-delay:0.80s">
       <circle cx="465.0" cy="210" r="5" fill="#a78bfa"/>
-      <text x="478.0" y="214" class="name">PowerShell
-        <tspan class="pct">1.0%</tspan></text>
+      <text x="478.0" y="214" class="name">HLSL
+        <tspan class="pct">1.1%</tspan></text>
     </g>
     <g class="fade" style="animation-delay:0.86s">
       <circle cx="25.0" cy="232" r="5" fill="#484f58"/>
       <text x="38.0" y="236" class="name">Other
-        <tspan class="pct">2.7%</tspan></text>
+        <tspan class="pct">3.0%</tspan></text>
     </g>
 </svg>
