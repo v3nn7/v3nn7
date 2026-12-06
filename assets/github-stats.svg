@@ -62,22 +62,22 @@
   </clipPath>
   <g clip-path="url(#bar)" class="fade" style="animation-delay:0.45s">
     <rect x="20" y="158" width="660" height="10" fill="#21262d"/>
-    <rect x="20.00" y="158" width="302.91" height="10" fill="#dea584"/><rect x="322.91" y="158" width="153.03" height="10" fill="#f34b7d"/><rect x="475.95" y="158" width="146.54" height="10" fill="#a8b9cc"/><rect x="622.48" y="158" width="19.40" height="10" fill="#3572a5"/><rect x="641.88" y="158" width="11.50" height="10" fill="#00c9ff"/><rect x="653.38" y="158" width="7.12" height="10" fill="#a78bfa"/><rect x="660.50" y="158" width="19.50" height="10" fill="#484f58"/>
+    <rect x="20.00" y="158" width="301.69" height="10" fill="#dea584"/><rect x="321.69" y="158" width="154.44" height="10" fill="#f34b7d"/><rect x="476.13" y="158" width="145.95" height="10" fill="#a8b9cc"/><rect x="622.08" y="158" width="19.32" height="10" fill="#3572a5"/><rect x="641.40" y="158" width="11.45" height="10" fill="#00c9ff"/><rect x="652.85" y="158" width="7.46" height="10" fill="#a78bfa"/><rect x="660.31" y="158" width="19.69" height="10" fill="#484f58"/>
   </g>
     <g class="fade" style="animation-delay:0.50s">
       <circle cx="25.0" cy="188" r="5" fill="#dea584"/>
       <text x="38.0" y="192" class="name">Rust
-        <tspan class="pct">45.9%</tspan></text>
+        <tspan class="pct">45.7%</tspan></text>
     </g>
     <g class="fade" style="animation-delay:0.56s">
       <circle cx="245.0" cy="188" r="5" fill="#f34b7d"/>
       <text x="258.0" y="192" class="name">C++
-        <tspan class="pct">23.2%</tspan></text>
+        <tspan class="pct">23.4%</tspan></text>
     </g>
     <g class="fade" style="animation-delay:0.62s">
       <circle cx="465.0" cy="188" r="5" fill="#a8b9cc"/>
       <text x="478.0" y="192" class="name">C
-        <tspan class="pct">22.2%</tspan></text>
+        <tspan class="pct">22.1%</tspan></text>
     </g>
     <g class="fade" style="animation-delay:0.68s">
       <circle cx="25.0" cy="210" r="5" fill="#3572a5"/>
