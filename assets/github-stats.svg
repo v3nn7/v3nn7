@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg"
     width="700" height="258" viewBox="0 0 700 258"
     role="img" aria-labelledby="title">
-  <title id="title">GitHub stats: 24 stars, 3 forks, 18 repositories, 3 followers</title>
+  <title id="title">GitHub stats: 25 stars, 3 forks, 18 repositories, 3 followers</title>
   <style>
     .value { font: 700 30px 'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif; }
     .label { font: 600 11px SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace; letter-spacing: 1.5px; fill: #8b949e; }
@@ -20,7 +20,7 @@
           fill="#161b22" stroke="#30363d"/>
     <rect x="16" y="0" width="32" height="3" rx="1.5" fill="#00c9ff"/>
     <text x="78.0" y="50" text-anchor="middle"
-          class="value" fill="#00c9ff">24</text>
+          class="value" fill="#00c9ff">25</text>
     <text x="78.0" y="76" text-anchor="middle"
           class="label">TOTAL STARS</text>
   </g>
@@ -62,12 +62,12 @@
   </clipPath>
   <g clip-path="url(#bar)" class="fade" style="animation-delay:0.45s">
     <rect x="20" y="158" width="660" height="10" fill="#21262d"/>
-    <rect x="20.00" y="158" width="299.70" height="10" fill="#dea584"/><rect x="319.70" y="158" width="157.60" height="10" fill="#f34b7d"/><rect x="477.30" y="158" width="144.98" height="10" fill="#a8b9cc"/><rect x="622.28" y="158" width="19.19" height="10" fill="#3572a5"/><rect x="641.47" y="158" width="11.37" height="10" fill="#00c9ff"/><rect x="652.85" y="158" width="7.48" height="10" fill="#a78bfa"/><rect x="660.33" y="158" width="19.67" height="10" fill="#484f58"/>
+    <rect x="20.00" y="158" width="300.14" height="10" fill="#dea584"/><rect x="320.14" y="158" width="157.84" height="10" fill="#f34b7d"/><rect x="477.98" y="158" width="145.20" height="10" fill="#a8b9cc"/><rect x="623.18" y="158" width="19.22" height="10" fill="#3572a5"/><rect x="642.40" y="158" width="11.39" height="10" fill="#00c9ff"/><rect x="653.79" y="158" width="7.49" height="10" fill="#a78bfa"/><rect x="661.29" y="158" width="18.71" height="10" fill="#484f58"/>
   </g>
     <g class="fade" style="animation-delay:0.50s">
       <circle cx="25.0" cy="188" r="5" fill="#dea584"/>
       <text x="38.0" y="192" class="name">Rust
-        <tspan class="pct">45.4%</tspan></text>
+        <tspan class="pct">45.5%</tspan></text>
     </g>
     <g class="fade" style="animation-delay:0.56s">
       <circle cx="245.0" cy="188" r="5" fill="#f34b7d"/>
@@ -97,6 +97,6 @@
     <g class="fade" style="animation-delay:0.86s">
       <circle cx="25.0" cy="232" r="5" fill="#484f58"/>
       <text x="38.0" y="236" class="name">Other
-        <tspan class="pct">3.0%</tspan></text>
+        <tspan class="pct">2.8%</tspan></text>
     </g>
 </svg>
